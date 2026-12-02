@@ -1,0 +1,18 @@
+category,item,modular_build_brl,commercial_turnkey_brl,price_basis,notes
+CAPEX,Floor stand with document tray (custom steel; anti-theft),2000,,estimate,Included in turnkey kiosk; 3 quotes required
+CAPEX,15-inch capacitive touchscreen,1800,,market reference,Included in turnkey kiosk
+CAPEX,"Mini-PC, Windows 11 Pro (built-in kiosk mode)",2200,,estimate,Included in turnkey kiosk
+CAPEX,80 mm thermal ticket printer,1023,,market reference,Included in turnkey kiosk
+CAPEX,Document camera 8 MP (phase 2 document pre-capture),1127,,market reference,Included in turnkey kiosk
+CAPEX,"Cables, surge protection, accessories",280,,estimate,Included in turnkey kiosk
+CAPEX,Turnkey kiosk (PC + touch + printer + scanner),,15000,estimate,No public price; sold on quote
+CAPEX,Isolated network segment for the kiosk,400,400,estimate,
+CAPEX,"Installation, floor anchoring",200,200,estimate,
+CAPEX,Signage and privacy notice,480,480,estimate,
+CAPEX,Accessibility: recorded narration + sign-language videos,1200,1200,estimate,
+CAPEX,Subtotal,10710,17280,calculated,
+CAPEX,Contingency 10%,1071,1728,calculated,
+CAPEX,Total CAPEX,11781,19008,calculated,Turnkey excludes software licence
+OPEX_ANNUAL,Software licence,0,,vendor quote,Turnkey licence usually monthly; not public
+OPEX_ANNUAL,Thermal paper (about 1 roll per week),780,780,estimate,
+OPEX_ANNUAL,Hardware warranty and support,,,,Modular: per-part warranty; turnkey: single support contract

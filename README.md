@@ -239,7 +239,7 @@ Brazil's data protection law (LGPD) applies to registry offices under the same r
 ## 7. Repository structure
 
 ```
-smart-triage-kiosk/
+Smart-triage-kiosk/
 ├── README.md                      # This case study
 ├── LICENSE                        # MIT
 ├── prototype/
@@ -266,8 +266,8 @@ smart-triage-kiosk/
 **Prototype:** no install needed.
 
 ```bash
-git clone https://github.com/pedrocembrone/smart-triage-kiosk.git
-cd smart-triage-kiosk/prototype
+git clone https://github.com/pedrocembrone/Smart-triage-kiosk.git
+cd Smart-triage-kiosk/prototype
 open index.html        # or double-click it; any modern browser works
 ```
 
